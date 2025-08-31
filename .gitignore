@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# jupyter
+.ipynb_checkpoints/
+
+# venv
+.venv/
+venv/
+ENV/
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# large/outputs (원하면 조정)
+data/
+outputs/
